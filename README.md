@@ -28,7 +28,7 @@ Production build:
     pip install -r requirements.txt
     uvicorn app.main:app --reload --port 8000
 
-The API health endpoint is http://localhost:8000/api/health. Configure VITE_ASSISTANT_API_URL in the root .env file if the API is hosted somewhere other than http://localhost:8000.
+The API health endpoint is http://localhost:8000/api/health. Set `VITE_ASSISTANT_API_URL` to the deployed FastAPI base URL (without `/api/assistant`) in the Vercel project environment variables, then redeploy the frontend. On the API host, set `CORS_ORIGINS` to the exact deployed portfolio origin (for example, `https://your-project.vercel.app`) so browser requests are allowed. For local development, the defaults allow the Vite origin at `http://localhost:5173`.
 
 ## AI Engineering laboratory
 
