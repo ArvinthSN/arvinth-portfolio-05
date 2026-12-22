@@ -1,5 +1,17 @@
 import { useState } from "react";
-import { ArrowDownRight, ArrowLeft, ArrowUpRight, Bot, Braces, CheckCircle2, ChevronRight, FileText, GitBranch, Layers3, Workflow } from "lucide-react";
+import {
+  ArrowDownRight,
+  ArrowLeft,
+  ArrowUpRight,
+  Bot,
+  Braces,
+  CheckCircle2,
+  ChevronRight,
+  FileText,
+  GitBranch,
+  Layers3,
+  Workflow,
+} from "lucide-react";
 import "./AISkills.css";
 
 type SkillGroup = "agent" | "harness" | "inference" | "rag" | "sdd" | "tooling";
