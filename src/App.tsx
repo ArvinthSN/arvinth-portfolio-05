@@ -96,7 +96,6 @@ export default function App() {
   return (
     <main>
       <div className="cursor-glow" />
-      <AKFace background />
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Arvinth home">ASN<span>®</span></a>
         <div className="header-center"><span className="status-dot" /> OPEN TO ENGINEERING OPPORTUNITIES</div>
@@ -117,6 +116,15 @@ export default function App() {
             <p>Curious about how things work.<br />Serious about making them useful.</p>
             <a className="round-link" href="#work" aria-label="Explore selected work"><ArrowDownRight /></a>
           </div>
+        </div>
+
+        <div className="hero-art" aria-label="Interactive 3D character illustration">
+          <div className="art-halo" />
+          <div className="art-orbit art-orbit-one" />
+          <div className="art-orbit art-orbit-two" />
+          <span className="art-coordinate mono">FIG. 03 / ASN</span>
+          <AKFace />
+          <div className="art-caption mono"><span>HUMAN ↔ MACHINE</span><span>INTERACTIVE STUDY</span></div>
         </div>
 
         <div className="hero-index mono"><span>SCROLL TO EXPLORE</span><span>© ASN / 2026—27</span></div>
